@@ -20,7 +20,7 @@ jobs:
       # job link, which answers 403 here without this scope (see projects-mcp #1).
       actions: read
     with:
-      allowed-bots: "mctl-claude-remote,github-actions,dependabot,mctl-agents"
+      allowed-bots: "mctl-claude-remote,github-actions,dependabot,mctl-agents,mctl-lab-bot"
       model-high: claude-sonnet-5-5
       conventions: |
         This is an experimental MCP gateway for Archetype AI Newton plus a
